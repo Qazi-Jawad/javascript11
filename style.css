@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #381d54);
+}
+
+/* Stopwatch Box */
+.box {
+  background: #ffffff;
+  padding: 25px;
+  width: 90%;
+  max-width: 320px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.box h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Display */
+#display {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #444;
+  letter-spacing: 2px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+/* Button Colors */
+button:nth-child(3) {
+  background: #28a745; /* Start */
+}
+
+button:nth-child(4) {
+  background: #dc3545; /* Stop */
+}
+
+button:nth-child(5) {
+  background: #ffc107;
+  color: #000; /* Reset */
+}
+
+/* Hover Effect */
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  #display {
+    font-size: 2rem;
+  }
+
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
